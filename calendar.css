@@ -1,0 +1,119 @@
+@page {
+  size: letter landscape;
+  margin: 0.35in;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Calibri, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #000000;
+}
+
+.month-page {
+  page-break-after: always;
+  width: 100%;
+}
+
+.month-page:last-child {
+  page-break-after: auto;
+}
+
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  padding: 0 10px;
+}
+
+.main-title {
+  font-size: 32pt;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.mini-cal {
+  border-collapse: collapse;
+  font-size: 7.5pt;
+  text-align: center;
+}
+
+.mini-cal caption {
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.mini-cal th,
+.mini-cal td {
+  padding: 1px 4px;
+}
+
+.cal-grid {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.cal-grid thead th {
+  background-color: #333333;
+  color: #FFFFFF;
+  font-size: 10pt;
+  font-weight: bold;
+  padding: 5px;
+  border: 1px solid #333333;
+  text-align: center;
+}
+
+.cal-grid tbody td {
+  border: 1px solid #666666;
+  height: 92px;
+  vertical-align: top;
+  padding: 4px 5px;
+  font-size: 8.5pt;
+  line-height: 1.25;
+}
+
+.cal-grid tbody td.other-month {
+  background-color: #D9D9D9;
+  color: #555555;
+}
+
+.cell-wrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.cell-header {
+  font-weight: normal;
+  margin-bottom: 2px;
+}
+
+.bold-line {
+  font-weight: bold;
+}
+
+.reg-line {
+  font-weight: normal;
+}
+
+.cell-bot {
+  margin-top: auto;
+}
+
+@media print {
+  .cal-grid thead th {
+    background-color: #333333 !important;
+    -webkit-print-color-adjust: exact;
+  }
+  .cal-grid tbody td.other-month {
+    background-color: #D9D9D9 !important;
+    -webkit-print-color-adjust: exact;
+  }
+}

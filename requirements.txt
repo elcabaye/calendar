@@ -1,0 +1,5 @@
+pyluach>=2.3.0
+astral>=3.2
+openpyxl>=3.1.0
+geopy>=2.4.0
+timezonefinder>=6.5.0
