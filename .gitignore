@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+events.csv
+*.xlsx
+*.html
+*.ics
